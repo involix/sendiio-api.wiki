@@ -24,7 +24,7 @@ _Checks if specified api token and secret are valid and if account is active_
    **Required:**
  
    `token=[string]`
-   `secret=[string]`
+  `secret=[string]`
 
 * **Response Examples:**
 
