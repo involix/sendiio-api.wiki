@@ -21,10 +21,9 @@ _Checks if specified api token and secret are valid and if account is active_
 
 * **Data Params**
 
-   **Required:**
- 
-   `token=[string]`
-  `secret=[string]`
+   **Required:**  
+    `token=[string]`  
+          `secret=[string]`
 
 * **Response Examples:**
 
