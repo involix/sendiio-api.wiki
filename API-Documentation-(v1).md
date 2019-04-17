@@ -1,0 +1,1 @@
+## [Authentication](https://github.com/eugenecooper/syndlab-wiki/wiki/Authentication-Endpoints-(v1)) 
