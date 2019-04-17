@@ -1,1 +1,1 @@
-## [Authentication](https://github.com/eugenecooper/syndlab-wiki/wiki/Authentication-Endpoints-(v1)) 
+## [Authentication](https://github.com/involix/sendiio-api/wiki/Auth-Endpoints-(v1)) 
