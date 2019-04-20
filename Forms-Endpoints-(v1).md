@@ -124,6 +124,14 @@ _Get form details by its id_
 
   `POST`
 
+* **Data Params**
+
+   **Required:**  
+    `successfully_subscribed_url=[url]`  
+          `already_subscribed_url=[url]`  
+          `email_list_id=[url]`_(required if phone_list_id is not supplied)_   
+          `phone_list_id=[url]`_(required if email_list_id is not supplied)_  
+          `name=[string]`_      
 
 * **Response Examples:**
 
