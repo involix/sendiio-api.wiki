@@ -37,7 +37,7 @@ _Subscribe to email or/and phone list and redirect to specified url_
 
 #### Get Email List
 ----
-_Ge email list details by id_   
+_Get email list details by id_   
 
 * **URL**
 
@@ -74,7 +74,7 @@ _Ge email list details by id_
 ```  
    
    
-  * **Code:** 401   
+  * **Code:** 404   
     **Content:** 
 ```json 
 {
@@ -87,3 +87,56 @@ _Ge email list details by id_
 }
 ``` 
    
+***
+  
+
+
+#### Get Phone List
+----
+_Get phone list details by id_   
+
+* **URL**
+
+  /api/v1/lists/phone/{list_id}
+
+* **Method:**
+
+  `GET`
+
+
+* **Response Examples:**
+
+  * **Code:** 200   
+    **Content:** 
+```json   
+{
+    "error": 0,
+    "msg": "OK",
+    "errors": [],
+    "data": {
+        "list": {
+            "id": 1,
+            "owner_id": 1,
+            "name": "test phone",
+            "description": null,
+            "notify_for_subscribe": 0,
+            "created_at": "2019-04-03 13:24:05",
+            "updated_at": "2019-04-15 14:47:30"
+        }
+    }
+}
+```  
+   
+   
+  * **Code:** 404   
+    **Content:** 
+```json 
+{
+    "error": 1,
+    "msg": "Error",
+    "errors": [
+        "Specified list id does not exist"
+    ],
+    "data": []
+}
+``` 
