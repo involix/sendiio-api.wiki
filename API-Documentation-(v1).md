@@ -3,3 +3,4 @@ NOTE: Each API request must be authorized with valid API token and secret. You c
       The only exceptions are endpoints that has '(public)' in their name, they don't require any auth at all.          
       
 ## [Authentication](https://github.com/involix/sendiio-api/wiki/Authentication-Endpoints-(v1)) 
+## [Lists](https://github.com/involix/sendiio-api/wiki/Lists-(v1))  
