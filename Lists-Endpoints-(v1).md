@@ -4,7 +4,7 @@
   
 
 
-#### Subscribe to a list (public)
+#### Subscribe to a List (public)
 ----
 _Subscribe to email or/and phone list and redirect to specified url_   
 
