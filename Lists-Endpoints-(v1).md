@@ -6,7 +6,8 @@
 
 #### Subscribe to a List (public)
 ----
-_Subscribe to email or/and phone list and redirect to specified url_   
+_Subscribe to email or/and phone list and redirect to specified url (can be used in a regular form)._    
+   _Also any additional fields on your request will be picked up and attached to specified email/phone number._ 
 
 * **URL**
 
