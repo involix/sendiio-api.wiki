@@ -140,3 +140,89 @@ _Get phone list details by id_
     "data": []
 }
 ``` 
+
+***
+  
+
+
+#### Get Email Lists
+----
+_Get all email lists belonging to the current user_   
+
+* **URL**
+
+  /api/v1/lists/email
+
+* **Method:**
+
+  `GET`
+
+
+* **Response Examples:**
+
+  * **Code:** 200   
+    **Content:** 
+```json   
+{
+    "error": 0,
+    "msg": "OK",
+    "errors": [],
+    "data": {
+        "lists": [
+            {
+                "id": 16,
+                "owner_id": 1,
+                "name": "test",
+                "description": null,
+                "notify_for_subscribe": 1,
+                "sender_name": "TEST USER",
+                "mail_from": null,
+                "updated_at": "2019-04-15 14:47:09",
+                "created_at": "2019-04-01 13:50:25"
+            }
+        ]
+    }
+}
+```  
+
+***
+  
+
+
+#### Get Phone Lists
+----
+_Get all phone lists belonging to the current user_   
+
+* **URL**
+
+  /api/v1/lists/phone
+
+* **Method:**
+
+  `GET`
+
+
+* **Response Examples:**
+
+  * **Code:** 200   
+    **Content:** 
+```json   
+{
+    "error": 0,
+    "msg": "OK",
+    "errors": [],
+    "data": {
+        "lists": [
+            {
+                "id": 1,
+                "owner_id": 1,
+                "name": "test phone",
+                "description": null,
+                "notify_for_subscribe": 0,
+                "created_at": "2019-04-03 13:24:05",
+                "updated_at": "2019-04-15 14:47:30"
+            }
+        ]
+    }
+}
+``` 
