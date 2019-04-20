@@ -159,3 +159,44 @@ _Get form details by its id_
     "data": []
 }
 ``` 
+
+
+#### Delete Form by ID
+----
+_Delete existing form by its id_   
+
+* **URL**
+
+  /api/v1/forms/{form_id}/delete
+
+* **Method:**
+
+  `GET`
+
+
+* **Response Examples:**
+
+  * **Code:** 200   
+    **Content:** 
+```json   
+{
+    "error": 0,
+    "msg": "OK",
+    "errors": [],
+    "data": []
+}
+```  
+   
+   
+  * **Code:** 404   
+    **Content:** 
+```json 
+{
+    "error": 1,
+    "msg": "Error",
+    "errors": [
+        "Specified form id does not exist"
+    ],
+    "data": []
+}
+``` 
