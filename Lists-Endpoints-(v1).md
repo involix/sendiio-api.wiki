@@ -1,12 +1,64 @@
+***
+  
+
+
+#### Subscribe to a List (programmatically) [public]
+----
+_Subscribe to email or/and phone list._    
+   _Also any additional fields on your request will be picked up and attached to specified email/phone number._ 
+
+* **URL**
+
+  /api/v1/lists/subscribe/json
+
+* **Method:**
+
+  `POST`
+
+* **Data Params**
+
+   **Required:**   
+          `email_list_id=[url]`_(required if phone_list_id is not supplied)_   
+          `phone_list_id=[url]`_(required if email_list_id is not supplied)_  
+          `email=[string]`_(required if email_list_id is supplied)_  
+          `phone=[string]`_(required if phone_list_id is supplied)_    
+
+* **Response Examples:**
+
+  * **Code:** 200   
+    **Content:** 
+```json   
+{
+    "error": 0,
+    "msg": "You were successfully subscribed",
+    "errors": [],
+    "data": []
+}
+```  
+   
+   
+  * **Code:** 401   
+    **Content:** 
+```json 
+{
+    "error": 1,
+    "msg": "Validation errors",
+    "errors": [
+        "Specified 'email_list_id' is invalid"
+    ],
+    "data": []
+}
+``` 
+
 
 
 ***
   
 
 
-#### Subscribe to a List (public)
+#### Subscribe to a List [public]
 ----
-_Subscribe to email or/and phone list and redirect to specified url (can be used in a regular form)._    
+_Subscribe to email or/and phone list and redirect to specified url (can be used as regular form's action url)._    
    _Also any additional fields on your request will be picked up and attached to specified email/phone number._ 
 
 * **URL**
