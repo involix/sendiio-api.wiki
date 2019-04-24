@@ -53,7 +53,58 @@ _Subscribe to email or/and phone list._
 
 
 ***
+ 
   
+
+
+#### Unsubscribe email from List [public]
+----
+Unsubscribe email from list._    
+
+* **URL**
+
+  /api/v1/lists/{list_id}/unsubscribe
+
+* **Method:**
+
+  `POST`
+
+* **Data Params**
+
+   **Required:**   
+          `email[string]`  
+       
+
+* **Response Examples:**
+
+  * **Code:** 200   
+    **Content:** 
+```json   
+{
+    "error": 0,
+    "msg": "You were successfully unsubscribed from the list",
+    "errors": [],
+    "data": []
+}
+```  
+   
+   
+  * **Code:** 404   
+    **Content:** 
+```json 
+{
+    "error": 1,
+    "msg": "Error",
+    "errors": [
+        "Specified 'list_id' does not exist"
+    ],
+    "data": []
+}
+``` 
+
+
+
+***
 
 
 #### Subscribe to a List [public]
