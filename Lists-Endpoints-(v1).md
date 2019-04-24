@@ -108,7 +108,7 @@ _Subscribe to email or/and phone list and redirect to specified url (can be used
 
 #### Unsubscribe Email from List [public]
 ----
-Unsubscribe email from list._    
+_Unsubscribe email from list._    
 
 * **URL**
 
