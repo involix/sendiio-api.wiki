@@ -57,7 +57,7 @@ _Subscribe to email or/and phone list._
   
 
 
-#### Unsubscribe email from List [public]
+#### Unsubscribe Email from List [public]
 ----
 Unsubscribe email from list._    
 
@@ -72,7 +72,7 @@ Unsubscribe email from list._
 * **Data Params**
 
    **Required:**   
-          `email[string]`  
+          `email=[string]`  
        
 
 * **Response Examples:**
