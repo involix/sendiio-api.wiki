@@ -442,7 +442,7 @@ _Get phone list fields by list id_
 
 #### Get Email List Field Values
 ----
-_Get email list field values by list id_   
+_Get email list emails along with their field values (only emails that has some field values are returned)_   
 
 * **URL**
 
@@ -502,6 +502,77 @@ _Get email list field values by list id_
     "msg": "Error",
     "errors": [
         "Specified email list does not exist"
+    ],
+    "data": []
+}
+``` 
+
+#### Get Phone List Field Values
+----
+_Get phone list numbers along with their field values (only phone numbers that has some field values are returned)_   
+
+* **URL**
+
+  /api/v1/lists/phone/fields-values/{list_id}
+
+* **Method:**
+
+  `GET`
+
+
+* **Response Examples:**
+
+  * **Code:** 200   
+    **Content:** 
+```json   
+{
+    "error": 0,
+    "msg": "OK",
+    "errors": [],
+    "data": [
+        {
+            "+234234232": {
+                "14": {
+                    "name": "Name",
+                    "value": "John Doe"
+                },
+                "879": {
+                    "name": "Country",
+                    "value": "US"
+                },
+                "898": {
+                    "name": "City",
+                    "value": "LA"
+                }
+            },
+            "+234234333": {
+                "14": {
+                    "name": "Name",
+                    "value": "Jane Doe"
+                },
+                "879": {
+                    "name": "Country",
+                    "value": "Canada"
+                },
+                "898": {
+                    "name": "City",
+                    "value": "Vancouver"
+                }
+            }
+        }
+    ]
+}
+```  
+   
+   
+  * **Code:** 404   
+    **Content:** 
+```json 
+{
+    "error": 1,
+    "msg": "Error",
+    "errors": [
+        "Specified phone numbers list does not exist"
     ],
     "data": []
 }
