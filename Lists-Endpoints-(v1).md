@@ -439,3 +439,71 @@ _Get phone list fields by list id_
 }
 ``` 
 
+
+#### Get Email List Field Values
+----
+_Get email list field values by list id_   
+
+* **URL**
+
+  /api/v1/lists/email/fields-values/{list_id}
+
+* **Method:**
+
+  `GET`
+
+
+* **Response Examples:**
+
+  * **Code:** 200   
+    **Content:** 
+```json   
+{
+    "error": 0,
+    "msg": "OK",
+    "errors": [],
+    "data": [
+        {
+            "test@gmail.com": {
+                "1": {
+                    "name": "First Name",
+                    "value": "John"
+                },
+                "14": {
+                    "name": "Name",
+                    "value": "John Doe"
+                },
+                "879": {
+                    "name": "Country",
+                    "value": "US"
+                }
+            },
+            "test@live.com": {
+                "1": {
+                    "name": "First Name",
+                    "value": "Jane"
+                },
+                "14": {
+                    "name": "Name",
+                    "value": "Jane Doe"
+                }
+            }
+        }
+    ]
+}
+```  
+   
+   
+  * **Code:** 404   
+    **Content:** 
+```json 
+{
+    "error": 1,
+    "msg": "Error",
+    "errors": [
+        "Specified email list does not exist"
+    ],
+    "data": []
+}
+``` 
+
