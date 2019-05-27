@@ -166,7 +166,6 @@ _Get email list details by id_
     "data": {
         "list": {
             "id": 16,
-            "owner_id": 1,
             "name": "test",
             "description": null,
             "notify_for_subscribe": 1,
@@ -222,7 +221,6 @@ _Get phone list details by id_
     "data": {
         "list": {
             "id": 1,
-            "owner_id": 1,
             "name": "test phone",
             "description": null,
             "notify_for_subscribe": 0,
@@ -277,7 +275,6 @@ _Get all email lists belonging to the current user_
         "lists": [
             {
                 "id": 16,
-                "owner_id": 1,
                 "name": "test",
                 "description": null,
                 "notify_for_subscribe": 1,
@@ -321,7 +318,6 @@ _Get all phone lists belonging to the current user_
         "lists": [
             {
                 "id": 1,
-                "owner_id": 1,
                 "name": "test phone",
                 "description": null,
                 "notify_for_subscribe": 0,
