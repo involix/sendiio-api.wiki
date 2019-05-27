@@ -328,3 +328,114 @@ _Get all phone lists belonging to the current user_
     }
 }
 ``` 
+
+#### Get Email List Fields
+----
+_Get email list fields by list id_   
+
+* **URL**
+
+  /api/v1/lists/email/fields/{list_id}
+
+* **Method:**
+
+  `GET`
+
+
+* **Response Examples:**
+
+  * **Code:** 200   
+    **Content:** 
+```json   
+{
+    "error": 0,
+    "msg": "OK",
+    "errors": [],
+    "data": {
+        "fields": [
+            {
+                "id": 1,
+                "name": "First Name"
+            },
+            {
+                "id": 14,
+                "name": "Name"
+            }
+        ]
+    }
+}
+```  
+   
+   
+  * **Code:** 404   
+    **Content:** 
+```json 
+{
+    "error": 1,
+    "msg": "Error",
+    "errors": [
+        "Specified email list does not exist"
+    ],
+    "data": []
+}
+``` 
+
+#### Get Phone List Fields
+----
+_Get phone list fields by list id_   
+
+* **URL**
+
+  /api/v1/lists/phone/fields/{list_id}
+
+* **Method:**
+
+  `GET`
+
+
+* **Response Examples:**
+
+  * **Code:** 200   
+    **Content:** 
+```json   
+{
+    "error": 0,
+    "msg": "OK",
+    "errors": [],
+    "data": {
+        "fields": [
+            {
+                "id": 730,
+                "name": "Gender"
+            },
+            {
+                "id": 731,
+                "name": "Location"
+            },
+            {
+                "id": 729,
+                "name": "Name"
+            },
+            {
+                "id": 732,
+                "name": "Phone"
+            }
+        ]
+    }
+}
+```  
+   
+   
+  * **Code:** 404   
+    **Content:** 
+```json 
+{
+    "error": 1,
+    "msg": "Error",
+    "errors": [
+        "Specified phone numbers list does not exist"
+    ],
+    "data": []
+}
+``` 
+
