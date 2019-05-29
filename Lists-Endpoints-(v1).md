@@ -355,10 +355,12 @@ _Get email list fields by list id_
         "fields": [
             {
                 "id": 1,
+                "slug": "first_name"
                 "name": "First Name"
             },
             {
                 "id": 14,
+                "slug": "name"
                 "name": "Name"
             }
         ]
@@ -406,19 +408,13 @@ _Get phone list fields by list id_
         "fields": [
             {
                 "id": 730,
+                "slug": "gender"
                 "name": "Gender"
             },
             {
                 "id": 731,
+                "slug": "location"
                 "name": "Location"
-            },
-            {
-                "id": 729,
-                "name": "Name"
-            },
-            {
-                "id": 732,
-                "name": "Phone"
             }
         ]
     }
