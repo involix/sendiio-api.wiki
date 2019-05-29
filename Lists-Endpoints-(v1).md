@@ -355,12 +355,12 @@ _Get email list fields by list id_
         "fields": [
             {
                 "id": 1,
-                "slug": "first_name"
+                "slug": "first_name",
                 "name": "First Name"
             },
             {
                 "id": 14,
-                "slug": "name"
+                "slug": "name",
                 "name": "Name"
             }
         ]
@@ -408,12 +408,12 @@ _Get phone list fields by list id_
         "fields": [
             {
                 "id": 730,
-                "slug": "gender"
+                "slug": "gender",
                 "name": "Gender"
             },
             {
                 "id": 731,
-                "slug": "location"
+                "slug": "location",
                 "name": "Location"
             }
         ]
@@ -463,24 +463,29 @@ _Get email list emails along with their field values (only emails that has some 
             "test@gmail.com": {
                 "1": {
                     "name": "First Name",
+                    "slug": "first_name",
                     "value": "John"
                 },
                 "14": {
                     "name": "Name",
+                    "slug": "name",
                     "value": "John Doe"
                 },
                 "879": {
                     "name": "Country",
+                    "slug": "country",
                     "value": "US"
                 }
             },
             "test@live.com": {
                 "1": {
                     "name": "First Name",
+                    "slug": "first_name",
                     "value": "Jane"
                 },
                 "14": {
                     "name": "Name",
+                    "slug": "name",
                     "value": "Jane Doe"
                 }
             }
@@ -530,28 +535,34 @@ _Get phone list numbers along with their field values (only phone numbers that h
             "+234234232": {
                 "14": {
                     "name": "Name",
+                    "slug": "name",
                     "value": "John Doe"
                 },
                 "879": {
                     "name": "Country",
+                    "slug": "country",
                     "value": "US"
                 },
                 "898": {
                     "name": "City",
+                    "slug": "city",
                     "value": "LA"
                 }
             },
             "+234234333": {
                 "14": {
                     "name": "Name",
+                    "slug": "name",
                     "value": "Jane Doe"
                 },
                 "879": {
                     "name": "Country",
+                    "slug": "country",
                     "value": "Canada"
                 },
                 "898": {
                     "name": "City",
+                    "slug": "city",
                     "value": "Vancouver"
                 }
             }
