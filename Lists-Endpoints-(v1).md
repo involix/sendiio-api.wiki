@@ -138,6 +138,40 @@ _Unsubscribe email from list._
 ```  
 
 ***
+
+
+#### Unsubscribe phone number from list [public]
+----
+_Unsubscribe phone number from list._    
+
+* **URL**
+
+  /api/v1/lists/phone/{list_id}/unsubscribe
+
+* **Method:**
+
+  `POST`
+
+* **Data Params**
+
+   **Required:**   
+          `email=[string]`  
+       
+
+* **Response Examples:**
+
+  * **Code:** 200   
+    **Content:** 
+```json   
+{
+    "error": 0,
+    "msg": "You were successfully unsubscribed from the list",
+    "errors": [],
+    "data": []
+}
+```  
+
+***
   
 
 
