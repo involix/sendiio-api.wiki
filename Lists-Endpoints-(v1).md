@@ -155,7 +155,7 @@ _Unsubscribe phone number from list._
 * **Data Params**
 
    **Required:**   
-          `email=[string]`  
+          `phone=[string]`  
        
 
 * **Response Examples:**
