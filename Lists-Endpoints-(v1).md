@@ -190,7 +190,7 @@ _Unsubscribe phone number from list._
 
 #### Get Email List
 ----
-_Get email list details by id_   
+_Get email list details by encrypted id_   
 
 * **URL**
 
@@ -213,6 +213,7 @@ _Get email list details by id_
     "data": {
         "list": {
             "id": 16,
+            "encrypted_id": "eyJpdiI6Im1LVWhwS1lnUDZnbld4RkZncmp0Z1E9PSIsInZhbHVlIjoiZTU2YVB5QmU4bVZ1VFJ1UUQ2enIwQT09IiwibWFjIjoiMzc4OWM0OTBmYzllMjk5MWI2ODIxYzFkZGIxNDRiYTA1ZDA3MD",
             "name": "test",
             "description": null,
             "notify_for_subscribe": 1,
@@ -245,7 +246,7 @@ _Get email list details by id_
 
 #### Get Phone List
 ----
-_Get phone list details by id_   
+_Get phone list details by encrypted id_   
 
 * **URL**
 
