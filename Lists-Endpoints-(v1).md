@@ -4,9 +4,9 @@
 ### Important!  There is a breaking change in API for all the lists created after July 2, 2020. 
 ####     
 Previously you were using numeric list ids when using the endpoints below, but we decided to change list id format in order to improve your lists security.     
-Since list subscribe is a public API endpoint, anyone could try to guess your list id and (even though it's very unlikely to guess it) was potentially able to add subscribers to your lists. We didn't want to break the existing API integrations you might have, so we decided to keep subscribe endpoint public. However, list id is an encrypted token now, rather than an integer.    
-This way we can be sure that no one will be able add subscribers to your lists without your permission.    
-In order to obtain list id in a new format you should either visit 'My Lists' section on Sendiio and click on copy list id icon or retrieve all of your lists with API and get 'encrypted_id' from your lists' data.   
+Since list subscribe/unsubscribe are public API endpoints, anyone could try to guess your list ids and (even though it's very unlikely to guess it) was potentially able to add/remove subscribers on your lists. We didn't want to break the existing API integrations you might have, so we decided to keep subscribe/unsubscribe endpoints public. However, list id is an encrypted token now, rather than an integer.    
+This way we can be sure that no one will be able add/remove subscribers on your lists without you purposely sharing your token.    
+In order to obtain list id in a new format you should either visit 'My Lists' section on Sendiio and click on copy list id icon, or retrieve all of your lists with API and get 'encrypted_id' from your lists' data.   
 Once, again, **for lists created prior to the date above you can still use numeric ids, for newer lists that will result in validation error**.
 
 
@@ -213,7 +213,7 @@ _Get email list details by encrypted id_
     "data": {
         "list": {
             "id": 16,
-            "encrypted_id": "eyJpdiI6Im1LVWhwS1lnUDZnbld4RkZncmp0Z1E9PSIsInZhbHVlIjoiZTU2YVB5QmU4bVZ1VFJ1UUQ2enIwQT09IiwibWFjIjoiMzc4OWM0OTBmYzllMjk5MWI2ODIxYzFkZGIxNDRiYTA1ZDA3MD",
+            "encrypted_id": "pdiI6Im1LVWhwS1lnUDZnbld4RkZncmp0Z1E9PSIsInZhbHVlIjoiZTU2YVB5QmU4bVZ1VFJ1UUQ2enIwQT09IiwibWFjIjoiMzc4OWM0OTBmYzllMjk5MWI2ODIxYzFkZGIxNDRiYTA1ZDA3MD",
             "name": "test",
             "description": null,
             "notify_for_subscribe": 1,
@@ -269,6 +269,7 @@ _Get phone list details by encrypted id_
     "data": {
         "list": {
             "id": 1,
+            "encrypted_id": "pdiI6Im1LVWhwS1lnUDZnbld4RkZncmp0Z1E9PSIsInZhbHVlIjoiZTU2YVB5QmU4bVZ1VFJ1UUQ2enIwQT09IiwibWFjIjoiMzc4OWM0OTBmYzllMjk5MWI2ODIxYzFkZGIxNDRiYTA1ZDA3MD",
             "name": "test phone",
             "description": null,
             "notify_for_subscribe": 0,
@@ -323,6 +324,7 @@ _Get all email lists belonging to the current user_
         "lists": [
             {
                 "id": 16,
+                "encrypted_id": "pdiI6Im1LVWhwS1lnUDZnbld4RkZncmp0Z1E9PSIsInZhbHVlIjoiZTU2YVB5QmU4bVZ1VFJ1UUQ2enIwQT09IiwibWFjIjoiMzc4OWM0OTBmYzllMjk5MWI2ODIxYzFkZGIxNDRiYTA1ZDA3MD",
                 "name": "test",
                 "description": null,
                 "notify_for_subscribe": 1,
@@ -366,6 +368,7 @@ _Get all phone lists belonging to the current user_
         "lists": [
             {
                 "id": 1,
+                "encrypted_id": "pdiI6Im1LVWhwS1lnUDZnbld4RkZncmp0Z1E9PSIsInZhbHVlIjoiZTU2YVB5QmU4bVZ1VFJ1UUQ2enIwQT09IiwibWFjIjoiMzc4OWM0OTBmYzllMjk5MWI2ODIxYzFkZGIxNDRiYTA1ZDA3MD",
                 "name": "test phone",
                 "description": null,
                 "notify_for_subscribe": 0,
