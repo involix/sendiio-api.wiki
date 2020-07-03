@@ -31,8 +31,8 @@ _Subscribe to email or/and phone list._
 * **Data Params**
 
    **Required:**   
-          `email_list_id=[int]`_(required if phone_list_id is not supplied)_   
-          `phone_list_id=[int]`_(required if email_list_id is not supplied)_  
+          `email_list_id=[string]`_(required if phone_list_id is not supplied)_   
+          `phone_list_id=[string]`_(required if email_list_id is not supplied)_  
           `email=[string]`_(required if email_list_id is supplied)_  
           `phone=[string]`_(required if phone_list_id is supplied)_    
 
@@ -104,8 +104,8 @@ _Subscribe to email or/and phone list and redirect to specified url (can be used
    **Required:**  
     `successfully_subscribed_url=[url]`  
           `already_subscribed_url=[url]`  
-          `email_list_id=[int]`_(required if phone_list_id is not supplied)_   
-          `phone_list_id=[int]`_(required if email_list_id is not supplied)_  
+          `email_list_id=[string]`_(required if phone_list_id is not supplied)_   
+          `phone_list_id=[string]`_(required if email_list_id is not supplied)_  
           `email=[string]`_(required if email_list_id is supplied)_  
           `phone=[string]`_(required if phone_list_id is supplied)_    
 
