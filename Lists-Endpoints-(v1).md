@@ -1,7 +1,7 @@
 
 ***
 
-### Important!  There is a breaking change in API for all the lists created after July 2, 2020. 
+### Important!  There is a breaking change for all the lists created after July 2, 2020. 
 ####     
 Previously you were using numeric list ids when using the endpoints below, but we decided to change list id format in order to improve your lists security.     
 Since list subscribe/unsubscribe are public API endpoints, anyone could try to guess your list ids and (even though it's very unlikely to guess it) was potentially able to add/remove subscribers on your lists. We didn't want to break the existing API integrations you might have, so we decided to keep subscribe/unsubscribe endpoints public. However, list id is an encrypted token now, rather than an integer.    
