@@ -125,7 +125,7 @@ _Unsubscribe email from list._
 
 * **URL**
 
-  /api/v1/lists/{list_id}/unsubscribe
+  /api/v1/lists/{encrypted_id}/unsubscribe
 
 * **Method:**
 
@@ -159,7 +159,7 @@ _Unsubscribe phone number from list._
 
 * **URL**
 
-  /api/v1/lists/phone/{list_id}/unsubscribe
+  /api/v1/lists/phone/{encrypted_id}/unsubscribe
 
 * **Method:**
 
@@ -194,7 +194,7 @@ _Get email list details by id_
 
 * **URL**
 
-  /api/v1/lists/email/{list_id}
+  /api/v1/lists/email/{encrypted_id}
 
 * **Method:**
 
@@ -249,7 +249,7 @@ _Get phone list details by id_
 
 * **URL**
 
-  /api/v1/lists/phone/{list_id}
+  /api/v1/lists/phone/{encrypted_id}
 
 * **Method:**
 
@@ -382,7 +382,7 @@ _Get email list fields by list id_
 
 * **URL**
 
-  /api/v1/lists/email/fields/{list_id}
+  /api/v1/lists/email/fields/{encrypted_id}
 
 * **Method:**
 
@@ -431,11 +431,11 @@ _Get email list fields by list id_
 
 #### Get Phone List Fields
 ----
-_Get phone list fields by list id_   
+_Get phone list fields by encrypted id_   
 
 * **URL**
 
-  /api/v1/lists/phone/fields/{list_id}
+  /api/v1/lists/phone/fields/{encrypted_id}
 
 * **Method:**
 
@@ -489,7 +489,7 @@ _Get email list emails along with their field values (only emails that has some 
 
 * **URL**
 
-  /api/v1/lists/email/fields-values/{list_id}
+  /api/v1/lists/email/fields-values/{encrypted_id}
 
 * **Method:**
 
@@ -561,7 +561,7 @@ _Get phone list numbers along with their field values (only phone numbers that h
 
 * **URL**
 
-  /api/v1/lists/phone/fields-values/{list_id}
+  /api/v1/lists/phone/fields-values/{encrypted_id}
 
 * **Method:**
 
