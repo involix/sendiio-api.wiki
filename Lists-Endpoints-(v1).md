@@ -4,9 +4,9 @@
 ### Important!  There is a breaking change in API for all the lists created after July 2, 2020. 
 ####     
 Previously you were using numeric list ids when using the endpoints below, but we decided to change list id format in order to improve your lists security.     
-Since list subscribe is a public API endpoint anyone who knew your list id was potentially able to add subscribers to your lists. We didn't want to break the existing integrations you might have, so we decided to keep subscribe endpoint public. However, list id is an encrypted token now.    
+Since list subscribe is a public API endpoint, anyone could try to guess your list id and (even though it's very unlikely to guess it) was potentially able to add subscribers to your lists. We didn't want to break the existing API integrations you might have, so we decided to keep subscribe endpoint public. However, list id is an encrypted token now, rather than an integer.    
 This way we can be sure that no one will be able add subscribers to your lists without your permission.    
-In order to obtain list id in a new format you should either visit 'My Lists' section on Sendiio and click on copy list id icon or retrieve all of your lists with API and get 'encrypted_id' from lists' data.   
+In order to obtain list id in a new format you should either visit 'My Lists' section on Sendiio and click on copy list id icon or retrieve all of your lists with API and get 'encrypted_id' from your lists' data.   
 Once, again, **for lists created prior to the date above you can still use numeric ids, for newer lists that will result in validation error**.
 
 
