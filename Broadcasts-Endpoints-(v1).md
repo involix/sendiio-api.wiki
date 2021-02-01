@@ -141,3 +141,18 @@
 
       ```
 
+    * **Code**: 200  
+     **Content:**
+
+      ```
+       {
+         "error": 1,
+         "msg": "Validation errors",
+         "errors": {
+           "lists": [
+             "The lists field is required."
+           ]
+         },
+         "data": []
+       }
+      ```
