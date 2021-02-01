@@ -113,3 +113,13 @@
 
   **Required:**
 
+  `name=[string]` _(required)_
+  `subject=[string]` _(required)_
+  `email_raw_content=[string]` _(required)_
+  `send_to_type=[string]` _(required)_
+  `from_type=[string]` _(required)_
+  `from_list_id=[string]` _(required)_
+  `lists=[string]` _(required)_
+  `run_date_time=[string]` _(required)_
+  `sender_name=[string]` _(required)_
+  `name=[string]` _(required)_
