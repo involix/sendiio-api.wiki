@@ -127,7 +127,17 @@
 
 * **Response Examples:**
 
-        * **Code**: 200
-        **Content:**
+    * **Code**: 200  
+     **Content:**
 
+      ```
+       {
+         "error": 0,
+         "msg": "Broadcast successfully created",
+         "data": {
+           "broadcast_id": 701
+         }
+       }
+
+      ```
 
