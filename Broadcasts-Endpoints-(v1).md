@@ -293,9 +293,9 @@
             "opened_not_by_count": 0,
             "clicked_not_by_count": 0,
             "unsub": 0
+          }
+          ]
         }
-    ]
-}
 
       ```
 
