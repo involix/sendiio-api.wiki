@@ -1,0 +1,98 @@
+
+***
+**Get list of broadcasts**
+
+***
+
+* **URL**
+
+  /api/v1/broadcasts
+
+* **Method:**
+
+  `GET`
+
+* **Response Examples:**
+
+    * **Code:** 200                                                                                                                             
+    **Content:**
+
+      ```
+      {                                                                                                                                              
+        "error": 0,
+        "msg": "OK",
+        "errors": [],
+        "data": [
+            "broadcasts": [
+             {
+                "id": 412,
+                "parent_broadcast": null,
+                "name": "Example Broadcast",
+                "subject": "Hello! It is example broadcast!",
+                "send_to_type": "lists",
+                "sender_name": "Alex",
+                "text": "Broadcast content",
+                "owner_id": 1,
+                "from_type": "elite",
+                "from_email": "example@email.com",
+                "from_account_id": 11,
+                "from_list_id": 128,
+                "run_at": "2019-11-11 15:01:16",
+                "timezone": null,
+                "is_suspend": 0,
+                "resend_hours": null,
+                "resend_subject": null,
+                "resend_subjects": null,
+                "resend_text": null,
+                "resend_count": null,
+                "token": "v3OKjS6AaP48p1dnBEQDk5eu2TYwXCVIZqhJiMcbr0N9xmRozsEvGsO7XYMLgWTzIcVea5jirAtBq2dk43fonU8JK6RDwNlZF1my",
+                "origin": "normal",
+                "is_locked": null,
+                "is_completed": 1,
+                "is_failed": 0,
+                "creation_completed": 1,
+                "rescheduled": null,
+                "target": "editor",
+                "failed_limit_exceeded": null,
+                "limit_per_day": null,
+                "created_at": "2019-11-11 15:00:16",
+                "updated_at": "2019-11-15 09:43:58"
+            },
+            {
+                "id": 483,
+                "parent_broadcast": null,
+                "name": "test broadcast",
+                "subject": "test broadcast subject",
+                "send_to_type": "lists",
+                "sender_name": "John",
+                "text": "<p>TEXT</p>",
+                "owner_id": 1,
+                "from_type": "service",
+                "from_email": "mail@example.com",
+                "from_account_id": 98,
+                "from_list_id": 243,
+                "run_at": "2020-03-02 08:07:01",
+                "timezone": null,
+                "is_suspend": 0,
+                "resend_hours": null,
+                "resend_subject": null,
+                "resend_subjects": null,
+                "resend_text": null,
+                "resend_count": null,
+                "token": "4XvDZgRbwdGn0UBA2eqWcmzOh59xHPKtQNp6uV731ofIijCElav7VSCrGDZRhiKaxOegTYQJFyNpMdl1c8sXWuAzfHBoL2kUwnE6",
+                "origin": "normal",
+                "is_locked": null,
+                "is_completed": 1,
+                "is_failed": 0,
+                "creation_completed": 1,
+                "rescheduled": null,
+                "target": "editor",
+                "failed_limit_exceeded": null,
+                "limit_per_day": null,
+                "created_at": "2020-03-02 08:06:01",
+                "updated_at": "2020-03-02 08:07:09"
+            }
+            ]
+        ]
+      }
+      ```
