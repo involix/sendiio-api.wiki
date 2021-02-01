@@ -1,4 +1,3 @@
-
 ***
 **Get list of broadcasts**
 
@@ -96,3 +95,21 @@
         ]
       }
       ```
+
+
+***
+**Create a new broadcast**
+
+***
+* **URL**
+
+  /api/v1/broadcasts/create
+
+* **Method:**
+
+  `POST`
+
+* **Data Params**
+
+  **Required:**
+
