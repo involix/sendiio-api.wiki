@@ -113,13 +113,15 @@
 
   **Required:**
 
-      `name=[string]` _(required)_
-      `subject=[string]` _(required)_
-      `email_raw_content=[string]` _(required)_
-      `send_to_type=[string]` _(required)_
-      `from_type=[string]` _(required)_
-      `from_list_id=[string]` _(required)_
-      `lists=[string]` _(required)_
-      `run_date_time=[string]` _(required)_
-      `sender_name=[string]` _(required)_
-      `name=[string]` _(required)_
+     `name=[string]`_(required)_  
+     `subject=[string]`_(required)_  
+     `email_raw_content=[string]`_(required)_  
+     `send_to_type=[string]`_(required, in: lists, tags)_  
+     `from_type=[string]`_(required, in: 'smtp', 'service', 'elite', 'sendiio_elite')_  
+     `from_list_id=[number]`_(required)_  
+     `lists=[string]`_(required if send_to_type is lists)_  
+     `tags=[string]`_(required if send_to_type is tags)_  
+     `run_date_time=[string]`_(required if run_immediately not exists, timestamp in format 'Y-m-d H:i')_  
+     `run_immediately =[string]`_(required if run_date_timenot exists)_  
+     `sender_name=[string]`_(required)_  
+
