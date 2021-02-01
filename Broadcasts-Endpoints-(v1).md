@@ -141,7 +141,7 @@
 
       ```
 
-    * **Code**: 200  
+    * **Code**: 401  
      **Content:**
 
       ```
@@ -156,3 +156,64 @@
          "data": []
        }
       ```
+
+***
+**Edit a broadcast**
+
+***
+* **URL**
+
+  /api/v1/broadcasts/{broadcast_id}/edit
+
+* **Method:**
+
+  `POST`
+
+* **Data Params**
+
+  **Required:**
+
+     `name=[string]`
+     `subject=[string]`
+     `email_raw_content=[string]`
+     `send_to_type=[string]`_(in: lists, tags)_  
+     `from_type=[string]`_(in: 'smtp', 'service', 'elite', 'sendiio_elite')_  
+     `from_list_id=[number]`
+     `lists=[array]`_(required if send_to_type is exists and equal "lists")_  
+     `tags=[array]`_(required if send_to_type is exists and equal "tags")_  
+     `run_date_time=[string]`_(timestamp in format 'Y-m-d H:i')_  
+     `run_immediately =[string]`
+     `sender_name=[string]`
+
+* **Response Examples:**
+
+    * **Code**: 200  
+     **Content:**
+
+      ```
+       {
+         "error": 0,
+         "msg": "Broadcast was successfully edited",
+         "data": {
+           "broadcast_id": 701
+         }
+       }
+
+      ```
+
+    * **Code**: 401  
+     **Content:**
+
+      ```
+       {
+         "error": 1,
+         "msg": "Validation errors",
+         "errors": {
+           "lists": [
+             "The lists field is required."
+           ]
+         },
+         "data": []
+       }
+      ```
+
