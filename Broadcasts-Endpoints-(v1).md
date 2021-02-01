@@ -217,3 +217,99 @@
        }
       ```
 
+***
+**Delete a broadcast**
+
+***
+* **URL**
+
+  /api/v1/broadcasts/{broadcast_id}/delete
+
+* **Method:**
+
+  `GET`
+
+* **Response Examples:**
+
+    * **Code**: 200  
+     **Content:**
+
+      ```
+       {
+         "error": 0,
+         "msg": "Broadcast was successfully deleted",
+         "data": {
+         }
+       }
+
+      ```
+
+    * **Code**: 401  
+     **Content:**
+
+      ```
+       {
+         "error": 1,
+         "msg": "Validation errors",
+         "errors": {
+           "Unable to delete broadcast"
+         },
+         "data": []
+       }
+      ```
+
+***
+**Get broadcast statistic**
+
+***
+* **URL**
+
+  /api/v1/broadcasts/{broadcast_id}/stats
+
+* **Method:**
+
+  `GET`
+
+* **Response Examples:**
+
+    * **Code**: 200  
+     **Content:**
+
+      ```
+        {
+          "error": 0,
+          "msg": "OK",
+          "errors": [],
+          "data": [
+          {
+            "total": 3,
+            "failed": 0,
+            "sent": 3,
+            "pending": 0,
+            "bounced": 0,
+            "reported": 0,
+            "opened": 0,
+            "clicked": 0,
+            "opened_not_by_count": 0,
+            "clicked_not_by_count": 0,
+            "unsub": 0
+        }
+    ]
+}
+
+      ```
+
+    * **Code**: 401  
+     **Content:**
+
+      ```
+       {
+         "error": 1,
+         "msg": "Validation errors",
+         "errors": {
+           "Sorry, there are no stats to show until broadcast starts."
+         },
+         "data": []
+       }
+      ```
+
