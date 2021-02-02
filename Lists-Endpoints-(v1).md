@@ -661,26 +661,26 @@ _Get emails of given list_
 
   * **Code:** 200   
     **Content:** 
-    ```json   
-        {
-          "error": 0,
-          "msg": "OK",
-          "errors": [],
-          "data": {
-            "page": "3",
-            "max_page": 5,
-            "emails": [
-              {
-                "id": 64926,
-                "owner_id": 1,
-                "email": "user1@example.com",
-                "updated_at": "2021-01-18 11:25:43",
-                "created_at": "2021-01-18 11:25:43",
-              },
-            ]
-          }
-        }
-      ```  
+```json   
+    {
+      "error": 0,
+      "msg": "OK",
+      "errors": [],
+      "data": {
+        "page": "3",
+        "max_page": 5,
+        "emails": [
+          {
+            "id": 64926,
+            "owner_id": 1,
+            "email": "user1@example.com",
+            "updated_at": "2021-01-18 11:25:43",
+            "created_at": "2021-01-18 11:25:43",
+          },
+        ]
+      }
+    }
+```  
    
    
   * **Code:** 404   
