@@ -636,3 +636,62 @@ _Get phone list numbers along with their field values (only phone numbers that h
 }
 ``` 
 
+
+***
+**Get list`s emails**
+***
+
+_Get emails of given list_
+
+* **URL**
+
+  /api/v1/lists/emails/{list_id}/{page=1}
+
+* **Method:**
+
+  `POST`
+
+* **Data Params**
+
+          `sort_by=[string]`_(optional, in: 'email', 'created_at')_  
+          `sort_direction=[string]`_(optional, default: asc, in: 'asc', 'desc')_  
+          `subscribed=[string]`_(optional, default: 0, in: 0, 1)_  
+
+* **Response Examples:**
+
+  * **Code:** 200   
+    **Content:** 
+```json   
+{
+    "error": 0,
+    "msg": "OK",
+    "errors": [],
+    "data": 
+        "page": "3",
+        "max_page": 5,
+        "emails": [
+            {
+                "id": 64926,
+                "owner_id": 1,
+                "email": "user1@example.com",
+                "updated_at": "2021-01-18 11:25:43",
+                "created_at": "2021-01-18 11:25:43",
+            },
+        ]
+}
+```  
+   
+   
+  * **Code:** 404   
+    **Content:** 
+```json 
+{
+    "error": 1,
+    "msg": "Error",
+    "errors": [
+        "Specified email list does not exist"
+    ],
+    "data": []
+}
+``` 
+
