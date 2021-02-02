@@ -624,7 +624,7 @@ _Get phone list numbers along with their field values (only phone numbers that h
    
    
   * **Code:** 404   
-    **Content:** 
+      **Content:** 
 ```json 
 {
     "error": 1,
@@ -681,8 +681,7 @@ _Get emails of given list_
       }
     }
 ```  
-   
-   
+     
   * **Code:** 404   
     **Content:** 
 ```json 
