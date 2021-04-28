@@ -264,7 +264,7 @@
 ***
 * **URL**
 
-  /api/v1/broadcasts/{broadcast_id}/stats
+  /api/v1/broadcasts/{broadcast_id}/stats/{from?}/{to?}
 
 * **Method:**
 
