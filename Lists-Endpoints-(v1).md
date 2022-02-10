@@ -696,7 +696,7 @@ _Get emails of given list_
 ``` 
 
 
-#### Get lists with a given email**
+#### Get lists with a given email
 ----
 
 _Get lists with a given email_
