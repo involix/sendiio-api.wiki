@@ -738,8 +738,8 @@ _Get lists with a given email_
 ``` 
 
 
-####Get lists with a given phone number
-
+#### Get lists with a given phone number
+----
 _Get lists with a given phone number_
 
 * **URL**
