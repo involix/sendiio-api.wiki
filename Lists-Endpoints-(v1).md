@@ -695,3 +695,50 @@ _Get emails of given list_
 }
 ``` 
 
+
+***
+**Get lists with a given email**
+***
+
+_Get lists with a given email_
+
+* **URL**
+
+  /api/v1/lists/email/address/{email} or /api/v1/lists/email?address={email}
+
+* **Method:**
+
+  `GET`
+
+* **Data Params**
+
+          `sort_by=[string]`_(optional, in: 'email', 'created_at')_  
+          `sort_direction=[string]`_(optional, default: asc, in: 'asc', 'desc')_  
+          `subscribed=[string]`_(optional, default: 0, in: 0, 1)_  
+
+* **Response Examples:**
+
+  * **Code:** 200   
+    **Content:** 
+```json   
+    {
+      "error": 0,
+      "msg": "OK",
+      "data": {
+         {
+            "id": 1,
+            "encrypted_id": "ABC",
+            "name": "My List"
+        }
+      }
+    }
+```  
+     
+  * **Code:** 200   
+    **Content:** 
+```json 
+{
+    "error": 0,
+    "msg": "Lists not found",
+}
+``` 
