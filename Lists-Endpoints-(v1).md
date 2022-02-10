@@ -736,3 +736,45 @@ _Get lists with a given email_
     "msg": "Lists not found",
 }
 ``` 
+
+
+***
+**Get lists with a given phone number**
+***
+
+_Get lists with a given phone number_
+
+* **URL**
+
+  /api/v1/lists/phone/number/{number} or /api/v1/lists/phone?number={number}
+
+* **Method:**
+
+  `GET`
+
+* **Response Examples:**
+
+  * **Code:** 200   
+    **Content:** 
+```json   
+    {
+      "error": 0,
+      "msg": "OK",
+      "data": {
+         {
+            "id": 1,
+            "encrypted_id": "ABC",
+            "name": "My List"
+        }
+      }
+    }
+```  
+     
+  * **Code:** 200   
+    **Content:** 
+```json 
+{
+    "error": 0,
+    "msg": "Lists not found",
+}
+``` 
