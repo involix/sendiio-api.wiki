@@ -710,12 +710,6 @@ _Get lists with a given email_
 
   `GET`
 
-* **Data Params**
-
-          `sort_by=[string]`_(optional, in: 'email', 'created_at')_  
-          `sort_direction=[string]`_(optional, default: asc, in: 'asc', 'desc')_  
-          `subscribed=[string]`_(optional, default: 0, in: 0, 1)_  
-
 * **Response Examples:**
 
   * **Code:** 200   
