@@ -47,3 +47,36 @@ _Add webhook for subscribing sendiio events(adding email to list, email unsubscr
 }
 ``` 
 
+#### Get all webhooks for sendiio events
+----
+_Get all webhooks for subscribing sendiio events_
+
+* **URL**
+
+  /api/v1/webhook/get
+
+* **Method:**
+
+  `GET` 
+
+* **Response Examples:**
+
+  * **Code:** 200   
+    **Content:** 
+```json   
+{
+    "status": true,
+    "msg": "OK",
+    "data": [
+        {
+            "url": "http://example.com",
+            "events": {
+                "email_added": true,
+                "clicked": false
+            }
+        }
+    ],
+    "error": 0
+}
+```  
+
