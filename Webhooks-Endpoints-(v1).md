@@ -13,8 +13,8 @@ _Add webhook for subscribing sendiio events(adding email to list, email unsubscr
 * **Data Params**
 
    **Required:**   
-          `url=[string]`_(required)_   
-          `email_added=[int]`_(optional. Available values: 1, 0)_
-          `opened=[int]`_(optional. Available values: 1, 0)_
-          `clicked=[int]`_(optional. Available values: 1, 0)_
-          `unsubscribed=[int]`_(optional. Available values: 1, 0)_
+          `url=[string]`_(required)_    
+          `email_added=[int]`_(optional. Available values: 1, 0)_    
+          `opened=[int]`_(optional. Available values: 1, 0)_    
+          `clicked=[int]`_(optional. Available values: 1, 0)_    
+          `unsubscribed=[int]`_(optional. Available values: 1, 0)_    
