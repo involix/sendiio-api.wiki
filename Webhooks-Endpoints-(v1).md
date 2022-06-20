@@ -80,3 +80,27 @@ _Get all webhooks subscriptions for Sendiio events_
 }
 ```  
 
+#### Delete webhook for Sendiio events
+----
+_Delete webhook for Sendiio events_
+
+* **URL**
+
+  /api/v1/webhook/delete/{webhook_id}
+
+* **Method:**
+
+  `GET` 
+
+* **Response Examples:**
+
+  * **Code:** 200   
+    **Content:** 
+```json   
+{
+    "status": true,
+    "msg": "Webhook successfully deleted.",
+    "data": [],
+    "error": 0
+}
+```  
