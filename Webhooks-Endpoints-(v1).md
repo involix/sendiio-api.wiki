@@ -1,6 +1,6 @@
 #### Add new webhook for sendiio events
 ----
-_Add webhook for subscribing sendiio events(adding email to list, email unsubscribing and other)_
+_Add a webhook to subscribe for Sendiio events (new emails in list, unsubscribes, etc.)_
 
 * **URL**
 
@@ -47,9 +47,9 @@ _Add webhook for subscribing sendiio events(adding email to list, email unsubscr
 }
 ``` 
 
-#### Get all webhooks for sendiio events
+#### Get all webhooks for Sendiio events
 ----
-_Get all webhooks for subscribing sendiio events_
+_Get all webhooks subscriptions for Sendiio events_
 
 * **URL**
 
